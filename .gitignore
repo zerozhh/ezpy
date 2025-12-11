@@ -205,3 +205,29 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# docs
+docs/
+
+# .cursor 
+.cursor/
+
+# 项目特定的构建产物
+*.whl
+*.tar.gz
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 临时文件
+*.swp
+*.swo
+*~
+*.tmp
